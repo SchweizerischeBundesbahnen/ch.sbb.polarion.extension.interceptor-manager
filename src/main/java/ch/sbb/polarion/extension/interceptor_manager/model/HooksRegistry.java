@@ -25,15 +25,14 @@ public enum HooksRegistry {
         hooks.addAll(OSGiUtils.lookupOSGiService(IActionHook.class));
         hooks.addAll(GuiceActionHooksFactory.build().getActionHooks());
         logger.info(hooks.size() + " hooks loaded.");
-        NamedSettingsRegistry.INSTANCE.getAll().clear();
-        hooks.forEach(hook -> NamedSettingsRegistry.INSTANCE.getAll().add(new HookSettings(hook)));
+        NamedSettingsRegistry.INSTANCE.replaceAll(hooks.stream().map(HookSettings::new).toList());
     }
 
     public synchronized void addHook(IActionHook actionHook) {
         logger.info("Adding hook: " + actionHook.getClass().getSimpleName());
         hooks.add(actionHook);
         logger.info("New number of hooks: " + hooks.size());
-        NamedSettingsRegistry.INSTANCE.getAll().add(new HookSettings(actionHook));
+        NamedSettingsRegistry.INSTANCE.register(List.of(new HookSettings(actionHook)));
     }
 
     public List<IActionHook> list() {
