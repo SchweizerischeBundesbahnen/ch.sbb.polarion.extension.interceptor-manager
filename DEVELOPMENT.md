@@ -121,7 +121,7 @@ of them come from the generic parent, so every extension understands the same se
 
 | Flag | Effect |
 | --- | --- |
-| `-DskipJsTests` | Skip the UI suite entirely. The rest of the build is unaffected. |
+| `-Dui.tests.skip` | Skip the UI suite entirely. The rest of the build is unaffected. |
 | `-DjsTestsNoDocker` | Run the suite on the host browser instead of in the image. The visual assertions skip themselves (they would fail on the host's font metrics), the behaviour tests and the coverage gate still run. |
 | `-DskipVisualJsTests` | Exclude the `*.visual.test.tsx` files from the run. Rarely needed - they already skip themselves outside the reference image. |
 | `-DinstallPlaywright` | Have the build download the Playwright browsers (`--with-deps`). Needed once on a machine that runs the suite outside Docker. |
