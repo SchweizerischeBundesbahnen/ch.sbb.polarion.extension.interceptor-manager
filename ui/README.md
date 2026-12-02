@@ -50,7 +50,7 @@ npm run test:update:docker     # regenerate the committed reference PNGs after a
 ```
 
 **In CI it is `npm run test:coverage:full`**, because the ESTA build agents have no docker-in-docker.
-`estaCloudPipeline.json` therefore passes `-DjsTestsNoDocker -DinstallPlaywrightNoDeps`, which switches
+`estaCloudPipeline.json` therefore passes `-Dui.tests.withoutDocker -Dui.playwright.install`, which switches
 the Maven `test` phase to that command and installs Chromium on the agent. It runs the behavior suite
 and the coverage gate; the visual suites detect that they are not in the reference environment (the
 `PIXEL_REFERENCES` flag the Docker wrapper sets) and **skip themselves** rather than failing on the

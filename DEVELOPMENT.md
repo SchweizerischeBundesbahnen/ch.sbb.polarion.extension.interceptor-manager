@@ -122,10 +122,9 @@ of them come from the generic parent, so every extension understands the same se
 | Flag | Effect |
 | --- | --- |
 | `-Dui.tests.skip` | Skip the UI suite entirely. The rest of the build is unaffected. |
-| `-DjsTestsNoDocker` | Run the suite on the host browser instead of in the image. The visual assertions skip themselves (they would fail on the host's font metrics), the behaviour tests and the coverage gate still run. |
-| `-DskipVisualJsTests` | Exclude the `*.visual.test.tsx` files from the run. Rarely needed - they already skip themselves outside the reference image. |
-| `-DinstallPlaywright` | Have the build download the Playwright browsers (`--with-deps`). Needed once on a machine that runs the suite outside Docker. |
-| `-DinstallPlaywrightNoDeps` | The same without the OS packages, for an agent where installing them needs root. |
+| `-Dui.tests.withoutDocker` | Run the tests natively (`npm run test:coverage:full`) instead of the Docker image. Needs the Playwright browser on the host (see `-Dui.playwright.install`). |
+| `-Dui.tests.npmExtraArgs="-- --exclude **/*.visual.test.tsx"` | Exclude the pixel-based visual-regression tests (`*.visual.test.tsx`), which only reproduce inside the Docker image. Only useful together with `-Dui.tests.withoutDocker`. |
+| `-Dui.playwright.install` | Install the Chromium browser binary before the tests. The host must already provide Chromium's system libraries. On a Debian/Ubuntu host with root, add `-Dui.playwright.installArgs=--with-deps` to install them too. |
 
 Regenerating a visual reference is a deliberate act and only valid inside the image:
 
