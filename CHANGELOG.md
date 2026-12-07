@@ -1,5 +1,27 @@
 # Changelog
 
+## [8.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/compare/v7.4.0...v8.0.0) (2026-12-07)
+
+
+### ⚠ BREAKING CHANGES
+
+* the extension requires Polarion 2612.
+
+### Features
+
+* build against Polarion 2612 ([#371](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/issues/371)) ([9ce8990](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/9ce8990d4919da8156da915c9cfe4fc80d004166)), closes [#370](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/issues/370)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @vitejs/plugin-react to v6.3.1 ([a2f65ad](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/a2f65ad77e8f71bf762ef18a3072f41a7df05efe))
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.generic to v17.0.1 ([916f0dc](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/916f0dc2706393f302f6cd2dc4889f0f679ba37b))
+* **deps:** update dependency eslint-plugin-jsx-a11y-x to v0.2.1 ([dd702d9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/dd702d90cb591c8c0577ba9dff251d1170b84fe8))
+* **deps:** update dependency globals to v17.15.0 ([a12f747](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/a12f74773959c3a850d334ab0b671f13f879895f))
+* **deps:** update dependency playwright to v1.65.2 ([8505feb](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/8505febf308ee378993274f5df323112e14d5e20))
+* **deps:** update dependency prettier to v3.10.2 ([5f822bd](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/5f822bd49fb6cb1a96e4ed2f26726a525bc5a8e2))
+* **deps:** update dependency vite to v8.4.1 ([d5e892e](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/d5e892e20f2873279e8177942e0ef4b189664d54))
+
 ## [7.4.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/compare/v7.3.0...v7.4.0) (2026-12-02)
 
 
