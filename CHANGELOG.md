@@ -1,5 +1,14 @@
 # Changelog
 
+## [8.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/compare/v8.0.0...v8.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([f1c03c2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/f1c03c212f86168889ddf4a947a5f2279a5d0023))
+* **deps:** update dependency typescript-eslint to v8.75.0 ([62e38f9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/62e38f9843d8788415ff6a7906c4679b803462a1))
+* update generic to 17.0.4 ([#374](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/issues/374)) ([f330312](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/f330312d9c8004b4711c34083c307c46cfd8abcd))
+
 ## [8.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/compare/v7.4.0...v8.0.0) (2026-12-07)
 
 
