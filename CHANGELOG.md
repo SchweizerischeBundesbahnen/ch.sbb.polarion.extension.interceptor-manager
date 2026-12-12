@@ -1,5 +1,13 @@
 # Changelog
 
+## [8.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/compare/v8.0.1...v8.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([482282d](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/482282da1724f6bb6505d3fe7ffa4aaef0d2c560))
+* **deps:** update dependency vite to v8.4.2 ([4c97cf7](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/4c97cf7d8ac68929a00e7e7a09ee625336908e02))
+
 ## [8.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/compare/v8.0.0...v8.0.1) (2026-12-11)
 
 
