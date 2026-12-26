@@ -1,5 +1,28 @@
 # Changelog
 
+## [8.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/compare/v8.0.1...v8.0.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.2 ([2b9a71c](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/2b9a71c57cf4c8aa94743fc5384dec9b858dbc23))
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v7 ([#379](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/issues/379)) ([9c6d485](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/9c6d48547d98579d7f43b98fb47aab7990a35228))
+* **deps:** update dependency @types/node to v26.6.12 ([bf8d881](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/bf8d88188282bdafc251d2232a2498161b146e96))
+* **deps:** update dependency @types/react to v19.3.4 ([6e368a9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/6e368a9a25ea7cba37f085c81ceb0c838af8290d))
+* **deps:** update dependency @vitejs/plugin-react to v6.4.0 ([62f7843](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/62f784324b5a83623d718c011c25ee15a9b906f8))
+* **deps:** update dependency eslint to v10.17.0 ([8422a46](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/8422a46eeb82a448dd4ae7f0aea566042b8fad5b))
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([482282d](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/482282da1724f6bb6505d3fe7ffa4aaef0d2c560))
+* **deps:** update dependency globals to v17.15.1 ([5e9654b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/5e9654bb1427ce938d3af711371d02a5065d96ec))
+* **deps:** update dependency playwright to v1.66.0 ([#378](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/issues/378)) ([6b07ce0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/6b07ce0e4a304e012868e514429fc32c43ba3385))
+* **deps:** update dependency playwright to v1.66.1 ([7b0c09e](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/7b0c09e214b944a5ca58037162cb091fb97c3b3c))
+* **deps:** update dependency prettier to v3.10.3 ([64db199](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/64db199858e17a78df011a828ebdafb67ee921a2))
+* **deps:** update dependency typescript-eslint to v8.76.0 ([b9e4969](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/b9e49699a4c2f8907823cbff1b8455659809d090))
+* **deps:** update dependency typescript-eslint to v8.77.0 ([bde8a79](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/bde8a790c5d6aa2270c45d1ef89281e3ac449e8d))
+* **deps:** update dependency vite to v8.4.2 ([4c97cf7](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/4c97cf7d8ac68929a00e7e7a09ee625336908e02))
+* **deps:** update dependency vite to v8.4.3 ([79811e9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/79811e9c9b123b69526534c42c35edf0d8a29eb2))
+* **deps:** update dependency vite to v8.4.4 ([5fbb7f9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/5fbb7f97ecdc68215d128f90080e8a933a5cdafb))
+* **deps:** update dependency vite to v8.4.5 ([5dd5c6c](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/commit/5dd5c6cc934c350686b1fbe143aedff49387cf0e))
+
 ## [8.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager/compare/v8.0.0...v8.0.1) (2026-12-11)
 
 
